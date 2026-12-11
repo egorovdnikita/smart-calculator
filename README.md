@@ -45,7 +45,7 @@ deploy.sh      публикация на Vercel
 
 ## Документация
 
-- [Паспорт проекта](CLAUDE.md)
+- [Паспорт проекта](AGENTS.md)
 - [Журнал аудитов](docs/AUDIT_LOG.md)
 - [Устройство и брейкпоинты](docs/architecture.md)
 - [Публикация](docs/deploy.md)
